@@ -1,5 +1,4 @@
 #include "pico/stdlib.h"
-#include "hardware/gpio.h"
 #include "led.h"
 #include "log.h"
 #include "device.h"
@@ -11,23 +10,12 @@
 
 #define LINE_SIZE 32
 
-const uint BUTTON_PIN = 15;
-const uint DEBOUNCE_MS = 20;
+const uint BLINK_HALF_PERIOD_MS = 500;
 
 char line[LINE_SIZE];
 uint line_length = 0;
 
-void cmd_enable(void)
-{
-    led_set(true);
-    LOG_INF("led %s\n", led_is_on() ? "on" : "off");
-}
-
-void cmd_disable(void)
-{
-    led_set(false);
-    LOG_INF("led %s\n", led_is_on() ? "on" : "off");
-}
+uint64_t last_toggle_us = 0;
 
 void cmd_info(void)
 {
@@ -69,9 +57,12 @@ void cmd_clk_info(void)
     clk_info();
 }
 
+void cmd_uptime(void)
+{
+    uptime();
+}
+
 const struct command_t commands[] = {
-    { "enable", cmd_enable },
-    { "disable", cmd_disable },
     { "info", cmd_info },
     { "version", cmd_version },
     { "ping", cmd_ping },
@@ -80,6 +71,7 @@ const struct command_t commands[] = {
     { "dev_info", cmd_dev_info },
     { "boot_info", cmd_boot_info },
     { "clk_info", cmd_clk_info },
+    { "uptime", cmd_uptime },
 };
 
 const uint command_count = sizeof(commands) / sizeof(commands[0]);
@@ -134,11 +126,15 @@ void read_line(void)
     }
 }
 
-bool get_button_debounce(uint pin)
+void blink(void)
 {
-    bool state = gpio_get(pin);
-    sleep_ms(DEBOUNCE_MS);
-    return state && gpio_get(pin);
+    uint64_t now_us = time_us_64();
+
+    if (now_us - last_toggle_us >= BLINK_HALF_PERIOD_MS * 1000)
+    {
+        last_toggle_us = now_us;
+        led_toggle();
+    }
 }
 
 int main()
@@ -147,23 +143,9 @@ int main()
 
     led_init();
 
-    gpio_init(BUTTON_PIN);
-    gpio_set_dir(BUTTON_PIN, GPIO_IN);
-    gpio_pull_up(BUTTON_PIN);
-
-    bool previous = false;
-
     while (1)
     {
-        bool current = get_button_debounce(BUTTON_PIN);
-
-        if (previous == true && current == false)
-        {
-            led_toggle();
-            LOG_INF("led %s\n", led_is_on() ? "on" : "off");
-        }
-
-        previous = current;
+        blink();
 
         read_line();
     }
