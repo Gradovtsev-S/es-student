@@ -3,61 +3,61 @@
 устройство: 2e8a:000a
 серийный номер: 5003181470635E1C
 порт: COM5
-начало: 2026-11-26T17:00:55
+начало: 2026-11-26T17:06:30
    0.000 --> uptime
-   0.136 <-- uptime
-   0.137 <-- dbg read_line:121 got uptime
-   0.137 <-- err handle_command:102 unknown command: uptime
-   0.540 --> boot_info
-   0.737 <-- boot_info
-   0.738 <-- dbg read_line:121 got boot_info
-   0.738 <-- vector table   0x10000100
-   0.738 <-- stack top    0x20042000
-   0.739 <-- reset        0x100001f7
-   0.739 <-- reset (even) 0x100001f6
-   0.739 <-- gpio in        0xd0000004
-   0.739 <-- led bit      0
-   0.740 <-- gpio_get     0
-   0.943 --> uptime
-   1.078 <-- uptime
-   1.079 <-- dbg read_line:121 got uptime
-   1.079 <-- err handle_command:102 unknown command: uptime
-   1.498 --> boot_info
-   1.679 <-- boot_info
-   1.679 <-- dbg read_line:121 got boot_info
-   1.679 <-- vector table   0x10000100
-   1.680 <-- stack top    0x20042000
-   1.680 <-- reset        0x100001f7
-   1.680 <-- reset (even) 0x100001f6
-   1.680 <-- gpio in        0xd0000004
-   1.681 <-- led bit      0
-   1.681 <-- gpio_get     0
-   2.086 --> uptime
-   2.220 <-- uptime
-   2.220 <-- dbg read_line:121 got uptime
-   2.220 <-- err handle_command:102 unknown command: uptime
-   2.630 --> boot_info
-   2.820 <-- boot_info
-   2.821 <-- dbg read_line:121 got boot_info
-   2.821 <-- vector table   0x10000100
-   2.822 <-- stack top    0x20042000
-   2.822 <-- reset        0x100001f7
-   2.822 <-- reset (even) 0x100001f6
-   2.822 <-- gpio in        0xd0000004
-   2.822 <-- led bit      0
-   2.823 <-- gpio_get     0
-   3.035 --> uptime
-   3.161 <-- uptime
-   3.162 <-- dbg read_line:121 got uptime
-   3.162 <-- err handle_command:102 unknown command: uptime
-   3.576 --> boot_info
-   3.762 <-- boot_info
-   3.762 <-- dbg read_line:121 got boot_info
-   3.763 <-- vector table   0x10000100
-   3.763 <-- stack top    0x20042000
-   3.764 <-- reset        0x100001f7
-   3.765 <-- reset (even) 0x100001f6
-   3.765 <-- gpio in        0xd0000004
-   3.765 <-- led bit      0
-   3.766 <-- gpio_get     0
+   0.001 <-- uptime
+   0.001 <-- dbg read_line:113 got uptime
+   0.002 <-- uptime: 20926 ms
+   0.412 --> boot_info
+   0.412 <-- boot_info
+   0.413 <-- dbg read_line:113 got boot_info
+   0.413 <-- vector table   0x10000100
+   0.413 <-- stack top    0x20042000
+   0.414 <-- reset        0x100001f7
+   0.414 <-- reset (even) 0x100001f6
+   0.414 <-- gpio in        0xd0000004
+   0.415 <-- led bit      0
+   0.415 <-- gpio_get     0
+   0.818 --> uptime
+   0.819 <-- uptime
+   0.819 <-- dbg read_line:113 got uptime
+   0.820 <-- uptime: 21744 ms
+   1.224 --> boot_info
+   1.225 <-- boot_info
+   1.225 <-- dbg read_line:113 got boot_info
+   1.226 <-- vector table   0x10000100
+   1.226 <-- stack top    0x20042000
+   1.226 <-- reset        0x100001f7
+   1.226 <-- reset (even) 0x100001f6
+   1.227 <-- gpio in        0xd0000004
+   1.227 <-- led bit      0
+   1.227 <-- gpio_get     0
+   1.643 --> uptime
+   1.644 <-- uptime
+   1.645 <-- dbg read_line:113 got uptime
+   1.645 <-- uptime: 22569 ms
+   2.063 --> boot_info
+   2.063 <-- boot_info
+   2.064 <-- dbg read_line:113 got boot_info
+   2.064 <-- vector table   0x10000100
+   2.064 <-- stack top    0x20042000
+   2.064 <-- reset        0x100001f7
+   2.065 <-- reset (even) 0x100001f6
+   2.065 <-- gpio in        0xd0000004
+   2.065 <-- led bit      1
+   2.065 <-- gpio_get     1
+   2.470 --> uptime
+   2.471 <-- uptime
+   2.471 <-- dbg read_line:113 got uptime
+   2.471 <-- uptime: 23396 ms
+   2.874 --> boot_info
+   2.875 <-- boot_info
+   2.875 <-- dbg read_line:113 got boot_info
+   2.876 <-- vector table   0x10000100
+   2.876 <-- stack top    0x20042000
+   2.876 <-- reset        0x100001f7
+   2.876 <-- reset (even) 0x100001f6
+   2.877 <-- gpio in        0xd0000004
+   2.877 <-- led bit      1
+   2.877 <-- gpio_get     1
 итог: отправлено команд 8, принято строк 48
