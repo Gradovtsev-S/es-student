@@ -1,0 +1,50 @@
+задание: 3.1.2
+проект: 311-adc
+устройство: 2e8a:000a
+серийный номер: 5003181470635E1C
+порт: COM5
+начало: 2026-12-15T22:33:20
+   0.000 --> 
+   0.502 --> help
+   0.503 <-- help
+   0.503 <-- help             list of commands
+   0.503 <-- charge_on        charge RC circuit through GP22
+   0.503 <-- charge_off       discharge RC circuit through GP22
+   0.503 <-- tm_start         start telemetry: tm_start [<period_ms>]
+   0.503 <-- tm_stop          stop telemetry
+   0.504 <-- get_temp         chip temperature, degrees Celsius
+   0.504 <-- get_voltage      voltage on GP26, ADC input 0
+   0.504 <-- button           button state and press count
+   0.504 <-- led_enable       turn led on
+   0.504 <-- led_disable      turn led off
+   0.504 <-- led_blink        blink led
+   0.504 <-- led_period       set blink period: led_period <period_ms>
+   0.504 <-- info             device passport
+   0.504 <-- uptime           time since reset
+   0.504 <-- pi_start         start pi calculation: pi_start [<terms>]
+   0.504 <-- pi               pi result or calculation state
+   0.504 <-- profiling        stopwatch counts, means and maxima
+   0.565 <-- profiling_reset  reset all stopwatch results
+   1.553 --> info
+   1.615 <-- info
+   1.615 <-- name: es-adc
+   1.615 <-- version: 1.0.0
+   1.615 <-- project: 311-adc
+   1.615 <-- repo: https://github.com/L3V666/es-student
+   1.615 <-- board: pico
+   1.616 <-- serial: 5003181470635E1C
+   1.616 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.616 <-- pico-sdk: 2.3.0
+   2.561 --> get_temp
+   2.625 <-- get_temp
+   2.625 <-- temp: 30.4 C
+   3.572 --> get_temp
+   3.635 <-- get_temp
+   3.635 <-- temp: 31.4 C
+   4.580 --> get_temp
+   4.644 <-- get_temp
+   4.644 <-- temp: 30.9 C
+   5.641 --> get_voltage
+   5.703 <-- get_voltage
+   5.703 <-- voltage: 0.666 V
+итог: отправлено кадров 7, принято строк 36
